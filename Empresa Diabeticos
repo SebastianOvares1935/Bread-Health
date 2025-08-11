@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BREAD Y Health — Repostería saludable para personas con diabetes</title>
+  <meta name="description" content="Repostería artesanal baja en azúcar, con ingredientes naturales y pensada para personas con diabetes. Postres saludables, recetas y asesoría nutricional. Envíos a domicilio.">
+  <style>
+    :root{--bg:#fff;--accent:#c04b6d;--muted:#6b6b6b;--card:#fbfbfb}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#222; background:var(--bg);line-height:1.5}
+    header{background:linear-gradient(90deg, rgba(192,75,109,0.95), rgba(255,157,166,0.95)); color:white;padding:28px 16px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+    .logo{font-weight:700;font-size:1.3rem}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center}
+    .hero h1{font-size:2rem;margin:0}
+    .hero p{margin:8px 0;color:rgba(255,255,255,0.95)}
+    .btn{background:white;color:var(--accent);padding:10px 16px;border-radius:10px;font-weight:700;display:inline-block;text-decoration:none;transition:all 0.2s ease}
+    .btn:hover{background:var(--accent);color:white}
+    main{padding:36px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:var(--card);border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(34,34,34,0.06)}
+    .product-image{height:140px;background:#eee;border-radius:8px;margin-bottom:12px;display:flex;align-items:center;justify-content:center;color:#999;font-weight:600}
+    h2{margin-top:0}
+    .small{font-size:0.9rem;color:var(--muted)}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#eef6f1;color:#116644;font-weight:700;font-size:0.85rem}
+    footer{padding:36px 0;background:#f7f7f7;color:#333;margin-top:36px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;margin-top:8px}
+    .flex{display:flex;gap:12px}
+    @media(min-width:720px){.hero{grid-template-columns:1fr 420px}.hero h1{font-size:2.6rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">BREAD Y Health</div>
+      <nav aria-label="Menú principal">
+        <a href="#productos">Productos</a>
+        <a href="#recetas">Recetas</a>
+        <a href="#sobre-nosotros">Nosotros</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+    <div class="container">
+      <div class="hero" role="region" aria-label="Introducción">
+        <div>
+          <h1>BREAD Y Health — Postres bajos en azúcar y llenos de sabor</h1>
+          <p>Repostería artesanal pensada para personas con diabetes. Endulzantes naturales, control en porciones y sabor auténtico en cada bocado.</p>
+          <p><a class="btn" href="#productos">Ver productos</a> <span style="margin-left:12px;color:rgba(255,255,255,0.95)">Entrega local · Personalización · Asesoría nutricional</span></p>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 8px 0">Suscríbete y recibe 10% en tu primer pedido</h3>
+          <form id="newsletter" onsubmit="event.preventDefault();alert('¡Gracias por suscribirte! Te enviaremos nuestras novedades.');">
+            <label class="small">Correo electrónico</label>
+            <input type="email" placeholder="tucorreo@ejemplo.com" required />
+            <button class="btn" style="width:100%;margin-top:10px">Suscribirme</button>
+            <p class="small" style="margin-top:8px">Prometemos no enviar spam. Solo ofertas y recetas útiles.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Productos -->
+    <section id="productos">
+      <h2>Nuestros productos</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="product-image">🍰 Cheesecake sin azúcar</div>
+          <p>Cheesecake cremoso endulzado con stevia y base de almendra. Ideal para diabéticos.</p>
+          <span class="badge">Bajo en carbohidratos</span>
+        </div>
+        <div class="card">
+          <div class="product-image">🍫 Brownie keto</div>
+          <p>Brownie intenso de cacao 70% sin azúcar añadida. Perfecto para antojos saludables.</p>
+          <span class="badge">Sin gluten</span>
+        </div>
+        <div class="card">
+          <div class="product-image">🥧 Pie de manzana light</div>
+          <p>Relleno natural de manzana y canela con masa integral sin azúcar refinada.</p>
+          <span class="badge">Integral</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recetas -->
+    <section id="recetas" style="margin-top:28px">
+      <h2>Recetas saludables</h2>
+      <p class="small">Prepara en casa postres bajos en azúcar con nuestras recetas gratuitas.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Galletas de avena y stevia</h3>
+          <p>Fáciles, rápidas y deliciosas. Solo necesitas avena, stevia y huevo.</p>
+        </div>
+        <div class="card">
+          <h3>Muffins de plátano sin azúcar</h3>
+          <p>Perfectos para el desayuno o merienda, con plátano maduro y harina integral.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre nosotros -->
+    <section id="sobre-nosotros" style="margin-top:28px">
+      <h2>Sobre nosotros</h2>
+      <p>En BREAD Y Health creemos que la repostería puede ser deliciosa y saludable. Usamos ingredientes naturales, bajos en azúcar y de alta calidad, pensando en personas con diabetes o que cuidan su alimentación.</p>
+    </section>
+
+    <!-- Tienda -->
+    <section id="tienda" style="margin-top:28px">
+      <h2>Tienda en línea</h2>
+      <div class="card">
+        <p class="small">Compra segura con pagos por <strong>Stripe</strong> o <strong>PayPal</strong>. Envío a domicilio en tu zona.</p>
+        <iframe src="https://tu-tienda.com" style="width:100%;height:500px;border:none;border-radius:12px" title="Tienda en línea"></iframe>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" style="margin-top:28px">
+      <h2>Contáctanos</h2>
+      <form onsubmit="event.preventDefault();alert('¡Gracias! Responderemos pronto.');">
+        <label>Nombre</label>
+        <input type="text" required>
+        <label>Correo electrónico</label>
+        <input type="email" required>
+        <label>Mensaje</label>
+        <textarea rows="4" required></textarea>
+        <button class="btn" style="margin-top:12px">Enviar mensaje</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <div>
+          <strong>BREAD Y Health</strong>
+          <p class="small">Postres saludables para todos</p>
+        </div>
+        <div class="small">© 2025 BREAD Y Health · <a href="#contacto" style="color:var(--accent);text-decoration:none">Contacto</a></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
